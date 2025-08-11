@@ -25,6 +25,12 @@ Lamp Back Port
 </p>
 
 <p align="center">
+  <img src="https://github.com/AaryanPanigrahi/3-Stage-LED-Lamp/blob/main/Images/Battery%20Positive%20Terminal.jpg" width="300">
+<br>
+Battery Positive Terminal
+</p>
+
+<p align="center">
   <img src="https://github.com/AaryanPanigrahi/3-Stage-LED-Lamp/blob/main/Images/Lamp%20Back%20Port%202.jpg" width="300">
 <br>
 Lamp Back Port 2
@@ -34,12 +40,6 @@ Lamp Back Port 2
   <img src="https://github.com/AaryanPanigrahi/3-Stage-LED-Lamp/blob/main/Images/Metal%20Clip.jpg" width="300">
 <br>
 Metal Clip
-</p>
-
-<p align="center">
-  <img src="https://github.com/AaryanPanigrahi/3-Stage-LED-Lamp/blob/main/Images/Battery%20Positive%20Terminal.jpg" width="300">
-<br>
-Battery Positive Terminal
 </p>
 
 <p align="center">
